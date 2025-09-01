@@ -1,0 +1,49 @@
+#cache-warmer-modal {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cwm-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 500px;
+    max-height: 80%;
+    overflow: auto;
+}
+.cwm-progress {
+    width: 100%;
+    background: #eee;
+    height: 20px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+.cwm-bar {
+    height: 20px;
+    width: 0%;
+    background: #46b450;
+    border-radius: 10px;
+    transition: width 0.3s;
+}
+.cwm-results {
+    font-size: 13px;
+    max-height: 300px;
+    overflow-y: auto;
+    margin: 10px 0;
+    padding-left: 20px;
+}
+.cwm-close {
+    background: #2271b1;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.cwm-close:hover {
+    background: #135e96;
+}
